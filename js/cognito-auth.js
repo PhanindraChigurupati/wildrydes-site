@@ -99,10 +99,14 @@ var WildRydes = window.WildRydes || {};
             Pool: userPool
         });
     }
-
+    
     function toUsername(email) {
-        return email.replace('@', '-at-');
+    return email;
     }
+
+    // function toUsername(email) {
+    //     return email.replace('@', '-at-');
+    // }
 
     /*
      *  Event Handlers
